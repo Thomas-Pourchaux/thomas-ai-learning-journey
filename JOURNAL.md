@@ -9,6 +9,7 @@
 - Renamed my README by mistake. GitHub only displays a file named exactly `README.md`, so I renamed it back.
 
 ## 2026-11-30
+### What i did
 - Started my Python journey with OpenClassrooms. Learned how to write and execute a Python script, display messages in the console, and perform simple arithmetic calculations using Python.
 
 - ### Mistakes
