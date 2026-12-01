@@ -23,6 +23,7 @@
 - Practiced creating variables and displaying their values with print().
 - Experimented with updating variable values and observing how the output changes.
 - Wrote small scripts using custom variables and messages.
+- Used AI-generated exercises (Copilot) to reinforce concepts learned in the course and verify my understanding step by step.
   
 ### What I Learned
 - Python executes instructions sequentially from top to bottom.
